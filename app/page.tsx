@@ -51,11 +51,11 @@ function HomeSection() {
     <section
       id="home"
       ref={ref as React.Ref<HTMLElement>}
-      className="min-h-screen flex flex-col md:flex-row"
+      className="min-h-screen grid grid-cols-1 md:grid-cols-2"
     >
       {/* Left: text */}
       <div
-        className={`flex-1 flex flex-col justify-center px-10 md:px-16 lg:px-24 py-16 md:py-0 transition-all duration-700 ${
+        className={`flex flex-col justify-center px-10 md:px-16 lg:px-24 py-16 md:py-0 transition-all duration-700 ${
           inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
         }`}
       >
@@ -81,7 +81,7 @@ function HomeSection() {
       </div>
 
       {/* Right: image */}
-      <div className="flex-1 relative min-h-[50vh] md:min-h-screen">
+      <div className="relative min-h-[50vh] md:min-h-screen">
         <Image
           src="/images/image01.jpg"
           alt="Living room with fireplace"
@@ -100,10 +100,10 @@ function WorkSection() {
     <section
       id="work"
       ref={ref as React.Ref<HTMLElement>}
-      className="min-h-screen flex flex-col md:flex-row"
+      className="min-h-screen grid grid-cols-1 md:grid-cols-2"
     >
       {/* Left: image */}
-      <div className="flex-1 relative min-h-[50vh] md:min-h-screen order-2 md:order-1">
+      <div className="relative min-h-[50vh] md:min-h-screen order-2 md:order-1">
         <Image
           src="/images/image03.jpg"
           alt="Industrial loft with rocking chair"
@@ -114,7 +114,7 @@ function WorkSection() {
 
       {/* Right: text */}
       <div
-        className={`flex-1 flex flex-col justify-center px-10 md:px-16 lg:px-24 py-16 md:py-0 order-1 md:order-2 transition-all duration-700 ${
+        className={`flex flex-col justify-center px-10 md:px-16 lg:px-24 py-16 md:py-0 order-1 md:order-2 transition-all duration-700 ${
           inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
         }`}
       >
@@ -139,11 +139,11 @@ function AboutSection() {
     <section
       id="about"
       ref={ref as React.Ref<HTMLElement>}
-      className="min-h-screen flex flex-col md:flex-row"
+      className="min-h-screen grid grid-cols-1 md:grid-cols-2"
     >
       {/* Left: text */}
       <div
-        className={`flex-1 flex flex-col justify-center px-10 md:px-16 lg:px-24 py-16 md:py-0 transition-all duration-700 ${
+        className={`flex flex-col justify-center px-10 md:px-16 lg:px-24 py-16 md:py-0 transition-all duration-700 ${
           inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
         }`}
       >
@@ -160,7 +160,7 @@ function AboutSection() {
       </div>
 
       {/* Right: image */}
-      <div className="flex-1 relative min-h-[50vh] md:min-h-screen">
+      <div className="relative min-h-[50vh] md:min-h-screen">
         <Image
           src="/images/image02.jpg"
           alt="Plant on pallet table"
@@ -208,10 +208,10 @@ function ContactSection() {
     <section
       id="contact"
       ref={ref as React.Ref<HTMLElement>}
-      className="min-h-screen bg-[#f5f5f5] flex flex-col justify-center px-10 md:px-16 lg:px-32 py-16"
+      className="min-h-screen bg-[#f5f5f5] flex items-center justify-center px-10 md:px-16 lg:px-32 py-16"
     >
       <div
-        className={`max-w-xl transition-all duration-700 ${
+        className={`w-full max-w-xl transition-all duration-700 ${
           inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
         }`}
       >
